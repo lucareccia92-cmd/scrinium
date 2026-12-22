@@ -1,17 +1,19 @@
-# Scrittoio
+# Scrinium
 
 **Il tuo libro, sul computer e sul telefono.**
 
-Scrittoio è un'app gratuita per chi scrive un libro: un romanzo, un saggio, un libro per bambini o la propria storia. Raccoglie le idee, le fa diventare bozze e poi capitoli, e tiene personaggi, luoghi e trama sempre a portata di mano.
+Lo *scrinium* era il cofanetto in cui i Romani custodivano i rotoli scritti. Da lì viene la parola «scrigno».
+
+Scrinium è un'app gratuita per chi scrive un libro: un romanzo, un saggio, un libro per bambini o la propria storia. Raccoglie le idee, le fa diventare bozze e poi capitoli, e tiene personaggi, luoghi e trama sempre a portata di mano.
 
 ## Scarica
 
 | | |
 |---|---|
-| **Android** | [Scarica l'app per il telefono](https://github.com/lucareccia92-cmd/scrittoio/releases/latest/download/Scrittoio-android.apk) |
-| **Windows** | [Scarica il programma per il computer](https://github.com/lucareccia92-cmd/scrittoio/releases/latest/download/Scrittoio-windows.exe) |
+| **Android** | [Scarica l'app per il telefono](https://github.com/lucareccia92-cmd/scrinium/releases/latest/download/Scrinium-android.apk) |
+| **Windows** | [Scarica il programma per il computer](https://github.com/lucareccia92-cmd/scrinium/releases/latest/download/Scrinium-windows.exe) |
 
-![La Home di Scrittoio sul computer](immagini/computer.jpg)
+![La Home di Scrinium sul computer](immagini/computer.jpg)
 
 ## Cosa fa
 
@@ -52,8 +54,8 @@ Funziona sui telefoni a 64 bit, cioè quasi tutti quelli degli ultimi anni.
 
 ## Domande e problemi
 
-L'app è giovane e può avere difetti. Se qualcosa non va, scrivilo nella pagina [Issues](https://github.com/lucareccia92-cmd/scrittoio/issues): dì cosa stavi facendo, su quale dispositivo e quale versione usi. Quella pagina è pubblica: non incollarci i tuoi testi.
+L'app è giovane e può avere difetti. Se qualcosa non va, scrivilo nella pagina [Issues](https://github.com/lucareccia92-cmd/scrinium/issues): dì cosa stavi facendo, su quale dispositivo e quale versione usi. Quella pagina è pubblica: non incollarci i tuoi testi.
 
 ## Licenza
 
-Puoi scaricare e usare Scrittoio gratis, anche per i libri che vendi: ciò che scrivi è tuo. Il codice dell'app non è pubblico, e l'app non si può rivendere né modificare. I componenti di altri autori e le loro licenze sono in [LICENZE.txt](LICENZE.txt). Gli sfondi dipinti sono stati creati con l'intelligenza artificiale.
+Puoi scaricare e usare Scrinium gratis, anche per i libri che vendi: ciò che scrivi è tuo. Il codice dell'app non è pubblico, e l'app non si può rivendere né modificare. I componenti di altri autori e le loro licenze sono in [LICENZE.txt](LICENZE.txt). Gli sfondi dipinti sono stati creati con l'intelligenza artificiale.

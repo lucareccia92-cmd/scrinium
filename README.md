@@ -1,10 +1,8 @@
-# Scrinium
+![Scrinium, l'app gratuita per scrivere il tuo libro, sul computer e sul telefono](immagini/apertura.jpg)
 
-**Il tuo libro, sul computer e sul telefono.**
+<p align="center"><b>Italiano</b> · <a href="README.en.md">English</a></p>
 
-Lo *scrinium* era il cofanetto in cui i Romani custodivano i rotoli scritti. Da lì viene la parola «scrigno».
-
-Scrinium è un'app gratuita per chi scrive un libro: un romanzo, un saggio, un libro per bambini o la propria storia. Raccoglie le idee, le fa diventare bozze e poi capitoli, e tiene personaggi, luoghi e trama sempre a portata di mano.
+**Scrinium è un'app gratuita per chi scrive un libro.** Racconti, a voce o sulla tastiera, e lei tiene in ordine idee, personaggi, trama e capitoli. Quando rileggi ti aiuta a trovare ripetizioni e frasi troppo lunghe, senza intelligenza artificiale e senza account.
 
 ## Scarica
 
@@ -13,29 +11,39 @@ Scrinium è un'app gratuita per chi scrive un libro: un romanzo, un saggio, un l
 | **Android** | [Scarica l'app per il telefono](https://github.com/lucareccia92-cmd/scrinium/releases/latest/download/Scrinium-android.apk) |
 | **Windows** | [Scarica il programma per il computer](https://github.com/lucareccia92-cmd/scrinium/releases/latest/download/Scrinium-windows.exe) |
 
-![La Home di Scrinium sul computer](immagini/computer.jpg)
+Al primo avvio compare un avviso di sicurezza: [ecco perché, e come installarla](#come-si-installa).
 
-## Cosa fa
+## Come funziona
 
-- **Scrivi:** da un'idea nasce un appunto, dall'appunto una bozza. Quando la bozza ti convince, «Metti nel libro» la fa diventare capitolo.
-- **Costruisci:** schede per i personaggi e i luoghi, una mappa per la trama, la guida di stile e un'enciclopedia per il tuo mondo.
-- **Rileggi:** la Pagella segnala frasi troppo lunghe, ripetizioni e parole da evitare. Sono suggerimenti: decidi sempre tu.
-- **Torna indietro:** schede, luoghi e capitoli conservano le ultime venti versioni.
-- **Esporta:** PDF, Word, EPUB, Markdown, testo e HTML.
-- **Usa due dispositivi:** telefono e computer si allineano sulla stessa rete Wi-Fi, oppure con un file.
+![Racconta, costruisci, segui la strada, rileggi](immagini/come-funziona.jpg)
 
-<p>
-  <img src="immagini/telefono-home.jpg" width="31%" alt="La Home sul telefono">
-  <img src="immagini/telefono-scrivi.jpg" width="31%" alt="La pagina Scrivi">
-  <img src="immagini/telefono-mappa.jpg" width="31%" alt="La mappa della trama">
-</p>
+1. **Racconta.** Parla a ruota libera, oppure rispondi a qualche domanda. Le risposte sul protagonista diventano la sua scheda.
+2. **Costruisci.** Personaggi, luoghi, guida di stile ed enciclopedia del tuo mondo, sempre a portata di mano.
+3. **Segui la strada.** La trama è una mappa: ogni capitolo che scrivi fa un passo avanti.
+4. **Rileggi.** La Pagella segnala ripetizioni, frasi lunghe e parole da evitare. Sono suggerimenti: decidi sempre tu.
+5. **Metti nel libro.** Quando la bozza ti convince diventa un capitolo, e il libro si esporta in PDF, Word, EPUB, Markdown, testo e HTML.
+
+## Cosa puoi scrivere
+
+- **Un romanzo**, con personaggi, luoghi e una trama a tappe.
+- **La tua storia di vita**, a partire dai ricordi: l'infanzia, una svolta, le persone che contano.
+- **Un quaderno libero**, con una domanda nuova ogni giorno.
+
+## Falla tua
+
+![I cinque temi: Terracotta, Bosco, Mare, Pergamena, Crepuscolo](immagini/temi.jpg)
+
+Cinque temi con il loro paesaggio, tre stili e tre luminosità. Oppure scegli i tuoi colori.
 
 ## I tuoi testi restano tuoi
 
-- Non serve un account e non c'è un server: i testi restano sul tuo dispositivo.
-- L'app non usa l'intelligenza artificiale e non legge né manda a nessuno ciò che scrivi.
-- La dettatura usa il riconoscimento vocale del tuo dispositivo, che può passare da internet secondo le sue impostazioni.
-- I testi stanno solo sui tuoi dispositivi, quindi **fai ogni tanto una copia**: apri «Regole e canone», poi «Il progetto», e scegli «Scarica tutto il progetto».
+- **Niente account e niente server:** i testi stanno solo sui tuoi dispositivi.
+- **Niente intelligenza artificiale:** l'app non manda a nessuno ciò che scrivi.
+- **Copia di sicurezza automatica:** nei giorni in cui scrivi l'app copia tutto il progetto e tiene le ultime sette copie. Sono sullo stesso dispositivo, quindi ogni tanto mettine una altrove, per esempio su una chiavetta.
+- **Le ultime venti versioni** di schede e capitoli, con «Torna a com'era».
+- **Telefono e computer insieme:** si allineano sulla Wi-Fi di casa con un pulsante, oppure con un file.
+
+La dettatura usa il riconoscimento vocale del tuo dispositivo, che può passare da internet secondo le sue impostazioni.
 
 ## Come si installa
 
@@ -50,12 +58,18 @@ Funziona sui telefoni a 64 bit, cioè quasi tutti quelli degli ultimi anni.
 1. Scarica il programma e aprilo.
 2. Windows può mostrare «PC protetto», perché il programma non è firmato con un certificato a pagamento. Per continuare scegli «Ulteriori informazioni» e poi «Esegui comunque».
 
-**Per aggiornare** scarica la versione nuova e installala sopra quella che hai: i testi restano. Se usi telefono e computer, aggiorna tutti e due.
+**Per aggiornare** installa la versione nuova sopra quella che hai: i testi restano. Se usi telefono e computer, aggiorna tutti e due.
 
-## Domande e problemi
+## Dimmi cosa ne pensi
 
-L'app è giovane e può avere difetti. Se qualcosa non va, scrivilo nella pagina [Issues](https://github.com/lucareccia92-cmd/scrinium/issues): dì cosa stavi facendo, su quale dispositivo e quale versione usi. Quella pagina è pubblica: non incollarci i tuoi testi.
+L'app è giovane e può avere difetti. Se qualcosa non va, o se ti manca qualcosa, scrivilo nelle [Issues](https://github.com/lucareccia92-cmd/scrinium/issues): cosa stavi facendo, su quale dispositivo e con quale versione. Quella pagina è pubblica, quindi non incollarci i tuoi testi.
 
-## Licenza
+Se Scrinium ti piace, una ⭐ in alto a destra aiuta altre persone a trovarlo.
+
+## Il nome e la licenza
+
+<p align="center"><img src="immagini/scrigno.gif" width="300" alt="Lo scrigno di Scrinium si apre ed escono i rotoli"></p>
+
+Lo *scrinium* era il cofanetto in cui i Romani custodivano i rotoli scritti. Da lì viene la parola «scrigno».
 
 Puoi scaricare e usare Scrinium gratis, anche per i libri che vendi: ciò che scrivi è tuo. Il codice dell'app non è pubblico, e l'app non si può rivendere né modificare. I componenti di altri autori e le loro licenze sono in [LICENZE.txt](LICENZE.txt). Gli sfondi dipinti sono stati creati con l'intelligenza artificiale.

@@ -11,7 +11,7 @@
 | **Android** | [Scarica l'app per il telefono](https://github.com/lucareccia92-cmd/scrinium/releases/latest/download/Scrinium-android.apk) |
 | **Windows** | [Scarica il programma per il computer](https://github.com/lucareccia92-cmd/scrinium/releases/latest/download/Scrinium-windows.exe) |
 
-Al primo avvio compare un avviso di sicurezza: [ecco perché, e come installarla](#come-si-installa).
+Al primo avvio può comparire un avviso di sicurezza: [ecco perché, e come installarla](#come-si-installa).
 
 ## Come funziona
 

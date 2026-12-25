@@ -17,7 +17,7 @@ Al primo avvio può comparire un avviso di sicurezza: [ecco perché, e come inst
 
 ![Racconta, costruisci, segui la strada, rileggi](immagini/come-funziona.jpg)
 
-1. **Racconta.** Parla a ruota libera, oppure rispondi a qualche domanda. Le risposte sul protagonista diventano la sua scheda.
+1. **Racconta.** Tocca il microfono e parla a ruota libera, oppure rispondi a qualche domanda. Le risposte sul protagonista diventano la sua scheda.
 2. **Costruisci.** Personaggi, luoghi, guida di stile ed enciclopedia del tuo mondo, sempre a portata di mano.
 3. **Segui la strada.** La trama è una mappa: ogni capitolo che scrivi fa un passo avanti.
 4. **Rileggi.** La Pagella segnala ripetizioni, frasi lunghe e parole da evitare. Sono suggerimenti: decidi sempre tu.
@@ -33,7 +33,7 @@ Al primo avvio può comparire un avviso di sicurezza: [ecco perché, e come inst
 
 ![I cinque temi: Terracotta, Bosco, Mare, Pergamena, Crepuscolo](immagini/temi.jpg)
 
-Cinque temi con il loro paesaggio, tre stili e tre luminosità. Oppure scegli i tuoi colori.
+Cinque temi con il loro paesaggio, due stili e tre luminosità. Oppure scegli i tuoi colori.
 
 ## I tuoi testi restano tuoi
 

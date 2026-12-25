@@ -17,7 +17,7 @@
 
 ![Tell, build, follow the road, reread](immagini/come-funziona.jpg)
 
-1. **Tell.** Speak freely, or answer a few questions. Your answers about the main character become their profile.
+1. **Tell.** Tap the microphone and speak freely, or answer a few questions. Your answers about the main character become their profile.
 2. **Build.** Characters, places, a style guide and an encyclopedia of your world, always at hand.
 3. **Follow the road.** The plot is a map: every chapter you write takes you one step further.
 4. **Reread.** The report card points out repetitions, long sentences and words to avoid. They are suggestions: you decide.
@@ -29,7 +29,7 @@ You can write a **novel**, your **life story**, or keep a **free notebook** with
 
 ![The five themes](immagini/temi.jpg)
 
-Five themes, each with its own landscape, three styles and three brightness levels. Or pick your own colours.
+Five themes, each with its own landscape, two styles and three brightness levels. Or pick your own colours.
 
 ## Your writing stays yours
 

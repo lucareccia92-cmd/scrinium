@@ -38,12 +38,12 @@ Cinque temi con il loro paesaggio, due stili e tre luminosità. Oppure scegli i 
 ## I tuoi testi restano tuoi
 
 - **Niente account e niente server:** i testi stanno solo sui tuoi dispositivi.
-- **Niente intelligenza artificiale:** l'app non manda a nessuno ciò che scrivi.
+- **Niente intelligenza artificiale sui tuoi testi:** l'app non scrive e non riscrive al posto tuo, e non manda a nessuno ciò che scrivi.
 - **Copia di sicurezza automatica:** nei giorni in cui scrivi l'app copia tutto il progetto e tiene le ultime sette copie. Sono sullo stesso dispositivo, quindi ogni tanto mettine una altrove, per esempio su una chiavetta.
 - **Le ultime venti versioni** di schede e capitoli, con «Torna a com'era».
 - **Telefono e computer insieme:** si allineano sulla Wi-Fi di casa con un pulsante, oppure con un file.
 
-La dettatura usa il riconoscimento vocale del tuo dispositivo, che può passare da internet secondo le sue impostazioni.
+La dettatura veloce usa il riconoscimento vocale del tuo dispositivo, che può passare da internet secondo le sue impostazioni. Su molti telefoni Android puoi aggiungere quella precisa: un modello di riconoscimento vocale (Whisper) che si scarica una volta, 265 MB, e poi lavora sul telefono senza mandare la voce a nessuno.
 
 ## Come si installa
 

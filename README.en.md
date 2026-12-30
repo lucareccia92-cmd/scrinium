@@ -34,12 +34,12 @@ Five themes, each with its own landscape, two styles and three brightness levels
 ## Your writing stays yours
 
 - **No account and no server:** your texts live only on your devices.
-- **No AI:** the app never sends your writing to anyone.
+- **No AI on your writing:** the app never writes or rewrites for you, and never sends your writing to anyone.
 - **Automatic backup:** on the days you write, the app copies the whole project and keeps the last seven copies on the same device. Now and then, put one somewhere else too.
 - **The last twenty versions** of profiles and chapters.
 - **Phone and computer together:** they sync over your home Wi-Fi with one button, or with a file.
 
-Dictation uses your device's own speech recognition, which may go through the internet depending on its settings.
+Fast dictation uses your device's own speech recognition, which may go through the internet depending on its settings. On many Android phones you can add precise dictation: a speech recognition model (Whisper) that you download once, 265 MB, and that then works on the phone without sending your voice to anyone.
 
 ## Installing
 
